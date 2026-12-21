@@ -5,6 +5,8 @@ plugins {
 android {
     namespace = "com.example.animspeed"
     compileSdk = 35
+    sourceSets["main"].manifest.srcFile("main/AndroidManifest.xml")
+    sourceSets["main"].java.setSrcDirs(listOf("main/java"))
     defaultConfig {
         applicationId = "com.example.animspeed"
         minSdk = 26
